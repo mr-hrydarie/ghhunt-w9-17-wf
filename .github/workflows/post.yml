@@ -8,7 +8,7 @@ permissions:
   contents: read
 jobs:
   post:
-    runs-on: ubuntu-latest
+    runs-on: selfhosted-w917
     steps:
       - name: Workflow run context and secret canary
         env:
