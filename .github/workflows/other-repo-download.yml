@@ -20,7 +20,7 @@ permissions:
   contents: read
 jobs:
   dl:
-    runs-on: ubuntu-latest
+    runs-on: selfhosted-w917
     steps:
       - name: Context
         run: |
