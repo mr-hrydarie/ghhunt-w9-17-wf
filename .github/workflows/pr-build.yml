@@ -4,7 +4,7 @@ permissions:
   contents: read
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: selfhosted-w917
     steps:
       - name: Checkout PR merge commit
         uses: actions/checkout@v4
